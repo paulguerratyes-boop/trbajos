@@ -1,0 +1,16 @@
+{
+  "name": "tienda-gorras",
+  "version": "1.0.0",
+  "description": "Tienda Oficial Exclusiva - E-commerce de Gorras (versión JavaScript/Node.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "transbank-sdk": "^6.1.1",
+    "oracledb": "^6.5.1",
+    "dotenv": "^16.4.5"
+  }
+}
