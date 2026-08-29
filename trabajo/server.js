@@ -50,6 +50,6 @@ app.use(require("./routes/admin"));
 
   app.listen(PORT, () => {
     console.log("Iniciando servidor local web...");
-    console.log(`👉 Abre tu navegador e ingresa a: http://local_TiendagorrasCL:${PORT}\n`);
+    console.log(`👉 Abre tu navegador e ingresa a: http://local_host:${PORT}\n`);
   });
 })();
